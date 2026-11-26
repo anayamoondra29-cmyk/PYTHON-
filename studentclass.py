@@ -6,6 +6,6 @@ class students:
 def display(self):
     print(self.name,self.grade)
 
-s1=("Anaya","Bob")
-s2=("John","Jake")
-s3=("Mark","karl")
+s1=students("Grade 1","Anaya")
+s2=students("grade 2","bob")
+s3=students("Grade 3","karl")
